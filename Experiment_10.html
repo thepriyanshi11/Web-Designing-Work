@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEase</title>
+
+<style>
+/* Sabke liye */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:"Times New Roman", serif;
+  background:white;
+}
+
+/* Navbar - Flexbox yahi use hua hai */
+nav{
+  background:black;
+  color:white;
+  padding:15px 25px;
+
+  display:flex;                    /* teeno hisse ek line me */
+  justify-content:space-between;   /* left, center, right me gap */
+  align-items:center;              /* upar-neeche center */
+}
+
+/* Logo */
+.logo{
+  font-size:28px;
+  font-weight:bold;
+}
+
+/* Beech wale links */
+.menu{
+  display:flex;      /* links ek line me */
+  list-style:none;
+  gap:35px;          /* links ke beech gap */
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+}
+
+.menu a:hover{
+  color:orange;
+}
+
+/* Right side Cart aur Login */
+.right{
+  display:flex;
+  gap:25px;
+}
+
+.right a{
+  color:white;
+  text-decoration:none;
+  font-size:16px;
+}
+
+.right a:hover{
+  color:orange;
+}
+
+/* Neeche wala text */
+.main{
+  padding:5px;
+}
+
+.main h1{
+  font-size:30px;
+}
+
+.main p{
+  font-size:18px;
+}
+
+/* Mobile ke liye */
+@media(max-width:768px){
+  nav{
+    flex-direction:column;
+    gap:15px;
+  }
+  .menu{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <!-- Left -->
+  <div class="logo">ShopEase</div>
+
+  <!-- Center -->
+  <ul class="menu">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Products</a></li>
+    <li><a href="#">Categories</a></li>
+    <li><a href="#">Deals</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+
+  <!-- Right -->
+  <div class="right">
+    <a href="#">Cart 🛒</a>
+    <a href="#">Login</a>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<div class="main">
+  <h1>Welcome to ShopEase!</h1>
+  <p>Your one-stop destination for all shopping needs.</p>
+</div>
+
+</body>
+<br>
+<br>
+<br>
+<br>
+<p>
+            Name: Priyanshi <br>
+            Admission number: 2026B01010574 <br>
+            Section: CSE-11
+        </p>
+</html>
