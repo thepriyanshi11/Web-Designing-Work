@@ -1,0 +1,208 @@
+<!DOCTYPE>
+    <html>
+        <head>
+            <title>Student Registration form</title>
+            <style>
+*{
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #eaf2f8;
+    margin: 0;
+    padding: 30px;
+}
+
+
+form{ background-color: white;
+width: 60%;
+margin: auto;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+
+fieldset{
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+
+legend{ color: #2471a3;
+font-size: 22px;
+font-weight: bold;
+padding: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #333;
+
+}
+
+input{ width: 100%;
+padding: 10px;
+border: 1px solid #aaa;
+border-radius: 5px;
+font-size:15px;
+}
+
+
+input[type="text"],
+input[type="radio"],
+input[type="tel"],
+input[type="date"]{
+    background-color: #f8f9fa;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border: 2px solid #3498db;
+}
+
+
+select{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    font-size: 15px;
+}
+
+option{
+    background-color: white;
+    color: balck;
+    padding: 10px;
+}
+
+
+#gender-group{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+
+input[type="radio"] {
+    width: auto;
+    accent-color: #3498db;
+}
+
+
+.gender-group label{
+    display: inline;
+    margin: 0;
+    font-weight: normal;
+}
+
+textarea{
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    font-size: 15px;
+    resize: vertical;
+}
+
+input[type="file"] {
+    background-color: #f8f9fa;
+    padding: 8px;
+    cursor: pointer;}
+input[type="submit"] {
+    background-color: #2874a6;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+input[type="submit"]:hover {
+    background-color: #154360;
+
+input:required {
+    border-left: 3px solid #3498db;
+}
+
+
+@media screen and (max-width: 768px) {
+    form{
+        width: 100%;
+    }
+    body{
+        padding: 10px;
+    }
+    fieldset{
+        padding: 15px;
+    }
+}
+      </style>
+        </head>
+        <form>
+            <fieldset>
+                <legend>Student Registration Form</legend>
+                <label>Name</label>
+                <input type="text" name="Name" placeholder="Enter Your Name">
+                <br>
+                <br>
+                <label>Email</label>
+                <input type="text" name="Email" placeholder="Enter @g.mail">
+                <br>
+                <br>
+                <label>Mobile no.</label>
+                <input type="tel" name="Mobile no." placeholder="Enter Your mobile no.">
+                <br>
+                <br>
+                <label>Date Of Birth</label>
+                <input type="date" name="Date Of Birth" placeholder="Enter Your DOB">
+                <br>
+                <br>
+                <label>Gender</label>
+                <input type="radio" namme="Gender" value="Male">Male
+                <input type="radio" namme="Gender" value="Female">Female
+                <br>
+                <br>
+                <label>Course Selection</label>
+                <select>
+                    <option>--Select Course--</option>
+                    <option>B.tech</option> 
+                    <option>BCA</option>   
+                    <option>M.tech</option>         
+                    <option>MCA</option>   
+                    <option>MBA</option>
+                </select>
+                <br>
+                <br>
+                <label>Address</label>
+                <textarea rows="3" col="8"></textarea>
+                <br>
+                <br>
+                <label>Upload Photograph</label>
+                <input type="file" name="Upload Photograph">
+                <br>
+                <br>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+
+            </fieldset>
+        </form>
+
+    </html>
